@@ -1,0 +1,27 @@
+/* Reset styles for the floating panel */
+#blinq-floating-panel * {
+  box-sizing: border-box;
+  line-height: 1.4;
+}
+
+/* Dark theme scrollbar */
+#blinq-floating-panel::-webkit-scrollbar {
+  width: 8px;
+}
+
+#blinq-floating-panel::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 10px;
+}
+
+#blinq-floating-panel::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+#blinq-floating-panel::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+  background-clip: content-box;
+}

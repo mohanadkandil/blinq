@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//var/folders/5z/2023j7y13hs2s0tzn051n19r0000gn/T/TemporaryItems/NSIRD_screencaptureui_24Z9jz/**)",
+      "Read(//var/folders/5z/2023j7y13hs2s0tzn051n19r0000gn/T/TemporaryItems/NSIRD_screencaptureui_VD4U07/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
